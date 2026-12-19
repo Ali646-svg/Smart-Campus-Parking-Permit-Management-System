@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\ASUS\\Downloads\\Phase3_Dina_T10_CPP_Final\\Phase3_Dina_T10_CPP\\obj\\CampusPark\\x64\\Debug\\Http.obj",
+            "outputs": [
+                "C:\\Users\\ASUS\\Downloads\\Phase3_Dina_T10_CPP_Final\\Phase3_Dina_T10_CPP\\obj\\CampusPark\\x64\\Debug\\Http.h.obj.dt.module.json",
+                "C:\\Users\\ASUS\\Downloads\\Phase3_Dina_T10_CPP_Final\\Phase3_Dina_T10_CPP\\obj\\CampusPark\\x64\\Debug\\Http.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.0.0" type="device">
+  <diagram name="MVC Architecture" id="MVC-Architecture">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Title" value="Refined C++ MVC architecture" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#17343a;strokeColor=#17343a;spacing=7;fontStyle=1;fontSize=23;fontColor=#ffffff;">
+          <mxGeometry x="30" y="15" width="1340" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" value="Browser&lt;br&gt;HTML / CSS / JS" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="40" y="125" width="220" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="http" value="HttpServer&lt;br&gt;native HTTP transport" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="330" y="125" width="240" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="controller" value="WebController&lt;br&gt;routing, sessions, CSRF" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="640" y="125" width="245" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="view" value="WebView&lt;br&gt;escaped HTML and JSON" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="1010" y="125" width="345" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="Application&lt;br&gt;composition / injected clock" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="570" y="320" width="390" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="services" value="Model policy services&lt;br&gt;AccountService · PermitService · GateService&lt;br&gt;EnforcementService · AdminService" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="430" y="465" width="650" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="domain" value="Domain classes&lt;br&gt;see separate UML pages" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="35" y="690" width="245" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value="Repository / State&lt;br&gt;transactional copy and lock" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="470" y="690" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" value="Local quoted text&lt;br&gt;atomic replacement + backup" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="900" y="690" width="365" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="adapter" value="Abstract SISGateway / PaymentGateway&lt;br&gt;MockSIS / MockPayment" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="35" y="465" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="a0" value="HTTP request" edge="1" parent="1" source="browser" target="http" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="handle" edge="1" parent="1" source="http" target="controller" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="render" edge="1" parent="1" source="controller" target="view" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="dispatch" edge="1" parent="1" source="controller" target="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="owns / invokes" edge="1" parent="1" source="app" target="services" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="injected contracts" edge="1" parent="1" source="services" target="adapter" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="validation" edge="1" parent="1" source="services" target="domain" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" value="read / write" edge="1" parent="1" source="services" target="repo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" value="persist" edge="1" parent="1" source="repo" target="storage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Domain Role Hierarchy" id="Domain-Role-Hierarchy">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1480" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Title" value="Domain model — role hierarchy and ownership" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#17343a;strokeColor=#17343a;spacing=7;fontStyle=1;fontSize=23;fontColor=#ffffff;">
+          <mxGeometry x="30" y="15" width="1420" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Person" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;«abstract»&lt;br&gt;Person&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;- id_, name_, email_, phone_&lt;br&gt;- passwordHash_, active_, verified_&lt;hr&gt;+ role() / permissions() = 0&lt;br&gt;+ clone() = 0; + checkPassword()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="540" y="95" width="390" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="Driver" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;«abstract»&lt;br&gt;Driver&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ maxVehicle = 2&lt;hr&gt;+ getAllowedZone() = 0&lt;br&gt;+ registerVehicle(owned)&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="45" y="335" width="285" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="SecurityOfficer" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;SecurityOfficer&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;&lt;hr&gt;+ getBadgeNumber()&lt;br&gt;+ permissions()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="355" y="335" width="245" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ParkingAdmin" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;ParkingAdmin&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;&lt;hr&gt;+ getEmployeeID()&lt;br&gt;+ permissions()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="625" y="335" width="245" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="SystemAdmin" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;SystemAdmin&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;&lt;hr&gt;+ getEmployeeID()&lt;br&gt;+ permissions()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="895" y="335" width="245" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="UniversityManagement" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;UniversityManagement&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;&lt;hr&gt;+ permissions()&lt;br&gt;dashboard / reports&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#fff3d9;strokeColor=#b08c34;spacing=7;">
+          <mxGeometry x="1165" y="335" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Student" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Student&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;&lt;hr&gt;+ getStudentID()&lt;br&gt;+ getAllowedZone() = B&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="35" y="590" width="210" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="FacultyStaff" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;FacultyStaff&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;&lt;hr&gt;+ getEmployeeID()&lt;br&gt;+ getAllowedZone() = A&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="280" y="590" width="235" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="Vehicle" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Vehicle&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ plate, make, model, color&lt;br&gt;+ year, owner&lt;hr&gt;+ updateVehicleInfo()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="615" y="590" width="300" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="i0" value="" edge="1" parent="1" source="Driver" target="Person" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" value="" edge="1" parent="1" source="SecurityOfficer" target="Person" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" value="" edge="1" parent="1" source="ParkingAdmin" target="Person" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" value="" edge="1" parent="1" source="SystemAdmin" target="Person" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" value="" edge="1" parent="1" source="UniversityManagement" target="Person" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i5" value="" edge="1" parent="1" source="Student" target="Driver" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i6" value="" edge="1" parent="1" source="FacultyStaff" target="Driver" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as1" value="owns: 1 to 0..2" edge="1" parent="1" source="Driver" target="Vehicle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Note" value="Yellow = additional role, introduced to cover university-management reports.&lt;br&gt;All values and operations shown are representative of the C++ headers." vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#ffffff;strokeColor=#a2b3b2;spacing=7;fontSize=14;">
+          <mxGeometry x="975" y="590" width="460" height="145" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Domain Records and Associations" id="Domain-Records-and-Associations">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1500" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Title" value="Domain model — permits, zones and enforcement" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#17343a;strokeColor=#17343a;spacing=7;fontStyle=1;fontSize=23;fontColor=#ffffff;">
+          <mxGeometry x="30" y="15" width="1440" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Driver" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;«abstract»&lt;br&gt;Driver&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ maxVehicle = 2&lt;hr&gt;+ getAllowedZone() = 0&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="55" y="100" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Permit" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Permit&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ id, plate, zone, semester&lt;br&gt;+ owner, fee, qr, status&lt;br&gt;+ startDate, expiryDate&lt;hr&gt;+ isActive() / isExpired()&lt;br&gt;+ approve() / activate() / suspend()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="440" y="95" width="330" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Zone" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;ParkingZone&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ name, mode, capacity, occupied&lt;hr&gt;+ getFreeSpaces() / isFull()&lt;br&gt;+ recordEntry() / recordExit()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="1020" y="100" width="390" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="Vehicle" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Vehicle&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ plate, make, model, color&lt;br&gt;+ year, owner&lt;hr&gt;+ updateVehicleInfo()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="55" y="375" width="290" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;GuestPermit&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ guestName, guestPhone&lt;br&gt;+ visitDate, hostDepartment&lt;hr&gt;+ isActive() / isExpired() override&lt;br&gt;+ expireAtEndOfDay()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="440" y="365" width="330" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Payment&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ id, purpose, target, status&lt;br&gt;+ transactionRef, amount, owner&lt;hr&gt;+ isSuccessful()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="1020" y="375" width="390" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="Fine" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Fine&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ id, plate, type, status, amount&lt;br&gt;+ owner, officer, photoData&lt;hr&gt;+ markAsPaid() / markAsAppealed()&lt;br&gt;+ cancelFine()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="55" y="690" width="390" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="Appeal" value="&lt;div style=&quot;font-size:15px&quot;&gt;&lt;b&gt;Appeal&lt;/b&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left;font-size:13px&quot;&gt;+ id, fineId, reason, status&lt;br&gt;+ submittedAt, responseAt, owner&lt;hr&gt;+ resolve()&lt;/div&gt;" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#e8f4f1;strokeColor=#247873;spacing=7;">
+          <mxGeometry x="610" y="690" width="350" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="d0" value="owner ID: 1 to 0..*" edge="1" parent="1" source="Driver" target="Permit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="assigned zone" edge="1" parent="1" source="Permit" target="Zone" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="owner ID: 1 to 0..2" edge="1" parent="1" source="Driver" target="Vehicle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="selected plate" edge="1" parent="1" source="Vehicle" target="Permit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="target ID: fee" edge="1" parent="1" source="Permit" target="Payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" value="plate: 1 to 0..*" edge="1" parent="1" source="Vehicle" target="Fine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="target ID: fine" edge="1" parent="1" source="Fine" target="Payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" value="fine ID: 1 to 0..*" edge="1" parent="1" source="Fine" target="Appeal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="extends" value="" edge="1" parent="1" source="Guest" target="Permit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#44666a;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Note" value="Relationships are stored through IDs and plates. Service methods enforce the business constraints; record fields remain serializable." vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=15;fontColor=#17343a;fillColor=#ffffff;strokeColor=#a2b3b2;spacing=7;fontSize=14;">
+          <mxGeometry x="1020" y="690" width="390" height="155" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

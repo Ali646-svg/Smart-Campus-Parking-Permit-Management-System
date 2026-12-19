@@ -1,0 +1,33 @@
+AddressSanitizer + UndefinedBehaviorSanitizer (final sources)
+LeakSanitizer is disabled: the environment reported that leak detection cannot run under ptrace.
+PASS AT-01 two vehicles
+PASS AT-02 missing, duplicate, third
+PASS AT-03 role-based permits and payment
+PASS AT-04 duplicate and renewal
+PASS AT-05 entry and exit counts
+PASS AT-06 full and nearest zone
+PASS AT-07 guest Zone V
+PASS AT-08 guest exact expiry
+PASS AT-09 lookup, evidence and 3 fixed fines
+PASS AT-10 both suspension thresholds
+PASS AT-11 fine payment and appeal decisions
+PASS AT-12 QR and LPR entry
+PASS AT-13 all five entry denials
+PASS AT-14 reject then decline/retry
+PASS AT-15 exit replay is idempotent
+PASS AT-16 manual and outage reconciliation
+PASS AT-17 appeal day 14/15 and reinstatement
+PASS REG-01 concurrent last space and abandon
+PASS REG-02 persistence backup restore
+PASS REG-03 role and owner access
+PASS REG-04 SIS denial and invalid evidence
+PASS REG-05 student first come quota
+PASS REG-06 reservation timeout and duplicate guest
+PASS REG-07 expired permit exit and declined fine
+PASS REG-08 future guest and permit
+PASS REG-09 password change and inactive account
+PASS REG-10 unknown plate, reminder, backup
+PASS REG-11 zone lifecycle
+PASS REG-12 guest bypass forbidden
+PASS REG-13 QR matrix and complex store reload
+TOTAL 30 passed, 0 failed

@@ -1,0 +1,20 @@
+Final review: C++17 GCC clean build with -Wall -Wextra -Wpedantic.
+g++ (Debian 14.2.0-19) 14.2.0
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Models.cpp -o build/src/Models.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Crypto.cpp -o build/src/Crypto.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Repository.cpp -o build/src/Repository.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Common.cpp -o build/src/Common.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Accounts.cpp -o build/src/Accounts.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Permits.cpp -o build/src/Permits.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Gate.cpp -o build/src/Gate.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Enforcement.cpp -o build/src/Enforcement.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Admin.cpp -o build/src/Admin.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/QR.cpp -o build/src/QR.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/View.cpp -o build/src/View.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/Controller.cpp -o build/src/Controller.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/HttpServer.cpp -o build/src/HttpServer.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c src/main.cpp -o build/src/main.o
+g++ -Iinclude -std=c++17 -O2 -Wall -Wextra -Wpedantic -MMD -MP -c tests/acceptance.cpp -o build/tests/acceptance.o
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic build/src/Models.o build/src/Crypto.o build/src/Repository.o build/src/Common.o build/src/Accounts.o build/src/Permits.o build/src/Gate.o build/src/Enforcement.o build/src/Admin.o build/src/QR.o build/src/View.o build/src/Controller.o build/src/HttpServer.o build/src/main.o -lcrypto -pthread -o campuspark
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic build/src/Models.o build/src/Crypto.o build/src/Repository.o build/src/Common.o build/src/Accounts.o build/src/Permits.o build/src/Gate.o build/src/Enforcement.o build/src/Admin.o build/src/QR.o build/src/View.o build/src/Controller.o build/src/HttpServer.o build/tests/acceptance.o -lcrypto -pthread -o acceptance_tests
+JavaScript syntax: PASS

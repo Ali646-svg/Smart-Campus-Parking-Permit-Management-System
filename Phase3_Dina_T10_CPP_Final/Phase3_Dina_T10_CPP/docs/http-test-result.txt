@@ -1,0 +1,5 @@
+PASS HTTP-01 all role pages, login, RBAC and CSRF
+PASS QR-01 generated BMP matrix exactly matches independent QR encoder
+PASS HTTP-02 vehicles, permit review/payment retry, real QR, gate, shared dashboard
+PASS HTTP-03 guest, outage, evidence, suspension, appeal reinstatement, payment
+PASS HTTP-04 admin account/fee/backup/reports, static assets, persisted password hash

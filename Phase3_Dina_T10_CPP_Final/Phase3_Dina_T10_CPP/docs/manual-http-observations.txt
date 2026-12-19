@@ -1,0 +1,12 @@
+Final audit: direct operator curl requests against native C++ server (not browser rendering).
+<title>CampusPark | Sign in
+<title>CampusPark | Parking overview
+<h1>Parking overview
+<h2>Zone A
+<h2>Zone B
+<h2>Zone V
+Admin review HTTP 403
+Vehicle FINAL-MANUAL registered.
+1 of 2 registered vehicles
+Dashboard data:
+[{"zone":"A","status":"Available","nearest":"","total":100,"occupied":0,"free":100,"reserved":0,"synced_occupied":0},{"zone":"B","status":"Available","nearest":"","total":200,"occupied":0,"free":200,"reserved":0,"synced_occupied":0},{"zone":"V","status":"Available","nearest":"","total":40,"occupied":0,"free":40,"reserved":0,"synced_occupied":0}]

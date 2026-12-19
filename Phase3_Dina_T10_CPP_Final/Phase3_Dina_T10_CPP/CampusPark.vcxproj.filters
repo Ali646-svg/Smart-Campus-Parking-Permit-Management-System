@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{9b5d261d-95d6-4039-811c-c8eea8f1b2b2}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{18329af1-eb71-4e6a-8f5d-002161f8a042}</UniqueIdentifier></Filter>
+    <Filter Include="Web Assets"><UniqueIdentifier>{ded21eb8-45ee-4295-82d5-2520aaab137e}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Accounts.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Admin.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Common.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Controller.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Crypto.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Enforcement.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Gate.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\HttpServer.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Models.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Permits.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\QR.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Repository.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\View.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\main.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Http.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\Models.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\QR.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\Repository.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\Services.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\View.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup><None Include="static\style.css"><Filter>Web Assets</Filter></None><None Include="static\app.js"><Filter>Web Assets</Filter></None><None Include="README.md" /></ItemGroup>
+</Project>

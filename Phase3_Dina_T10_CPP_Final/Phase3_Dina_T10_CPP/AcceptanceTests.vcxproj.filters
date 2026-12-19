@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{6f263b55-056d-417e-8861-7aa75dd36d8a}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{b135666f-578a-41af-933e-3d003e0f77f7}</UniqueIdentifier></Filter>
+    <Filter Include="Web Assets"><UniqueIdentifier>{dc64933e-1132-43e1-8018-514ba635f36d}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Accounts.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Admin.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Common.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Controller.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Crypto.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Enforcement.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Gate.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\HttpServer.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Models.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Permits.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\QR.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Repository.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\View.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="tests\acceptance.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Http.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\Models.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\QR.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\Repository.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\Services.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\View.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+</Project>

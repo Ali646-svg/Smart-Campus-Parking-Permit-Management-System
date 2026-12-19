@@ -1,0 +1,22 @@
+test_AT_01 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_01) ... ok
+test_AT_02 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_02) ... ok
+test_AT_03 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_03) ... ok
+test_AT_04 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_04) ... ok
+test_AT_05 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_05) ... ok
+test_AT_06 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_06) ... ok
+test_AT_07 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_07) ... ok
+test_AT_08 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_08) ... ok
+test_AT_09 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_09) ... ok
+test_AT_10 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_10) ... ok
+test_AT_11 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_11) ... ok
+test_AT_12 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_12) ... ok
+test_AT_13 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_13) ... ok
+test_AT_14 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_14) ... ok
+test_AT_15 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_15) ... ok
+test_AT_16 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_16) ... ok
+test_AT_17 (test_acceptance_framework.Phase2AcceptanceTests.test_AT_17) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 6.418s
+
+OK
